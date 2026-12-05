@@ -79,16 +79,15 @@ nexus_math3/
 ├── audit_i18n.py       language leak audit
 ├── shoot.py            screenshot generator
 ├── requirements.txt
-├── modules/
-│   ├── __init__.py
-│   ├── m1_interpolation.py
-│   ├── m2_bisection.py
-│   ├── m3_open_methods.py
-│   ├── m4_integration.py
-│   ├── m5_linear_systems.py
-│   ├── m6_lu.py
-│   └── m7_curve_fitting.py
-└── shots/              screenshots
+└── modules/
+    ├── __init__.py
+    ├── m1_interpolation.py
+    ├── m2_bisection.py
+    ├── m3_open_methods.py
+    ├── m4_integration.py
+    ├── m5_linear_systems.py
+    ├── m6_lu.py
+    └── m7_curve_fitting.py
 ```
 
 ## CSV export
