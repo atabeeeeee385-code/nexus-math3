@@ -6,15 +6,7 @@ Course project for Math 3 (Numerical Analysis), Faculty of Computers and Informa
 
 ## Screenshots
 
-![Module menu, English UI](shots/14_module_menu_en.png)
-
-![Open Methods module, Plot tab, English UI](shots/15_m3_en.png)
-
-![Open Methods module, Comparison tab, English UI](shots/17_m3_en_comparison.png)
-
-![Numerical Integration module, animation midway, Arabic UI](shots/13_m4_animation_midway.png)
-
-![Linear Systems module, Plot tab, Arabic UI](shots/07_m5_linear_systems_plot.png)
+Screenshots are included in the project zip.
 
 ## What it does
 
